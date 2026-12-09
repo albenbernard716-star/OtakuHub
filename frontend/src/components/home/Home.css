@@ -1,0 +1,241 @@
+
+/* ================================
+   HOME HEADER
+================================ */
+
+.home-header {
+  width: 100%;
+  min-height: 90px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background-color: #080811;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* LOGO */
+
+.header-logo {
+  color: white;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+/* NAVIGATION */
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  transition: color 0.3s ease;
+}
+
+.header-nav a:hover {
+  color: #a78bfa;
+}
+
+/* SEARCH BAR */
+
+.header-search {
+  flex: 1;
+  max-width: 300px;
+}
+
+.header-search input {
+  width: 100%;
+  padding: 12px 16px;
+  background: #11111d;
+  border: 1px solid #333344;
+  outline: none;
+  color: white;
+  font-size: 13px;
+}
+
+.header-search input:focus {
+  border-color: #a78bfa;
+}
+
+.header-search input::placeholder {
+  color: #888;
+}
+
+/* HEADER ACTIONS */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header-actions button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.header-actions button:hover {
+  color: #a78bfa;
+}
+
+/* RESPONSIVE HEADER */
+
+@media (max-width: 768px) {
+  .home-header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 5%;
+    gap: 18px;
+  }
+
+  .header-search {
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .header-nav {
+    gap: 15px;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+}
+
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero-section {
+  width: 100%;
+  min-height: 600px;
+  padding: 70px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background-color: #080811;
+  overflow: hidden;
+}
+
+/* HERO TEXT */
+
+.hero-content {
+  flex: 1;
+  max-width: 550px;
+}
+
+.hero-tagline {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  color: #aaa;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  padding: 15px 25px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-primary-btn {
+  background-color: #a78bfa;
+  color: #080811;
+  border: 1px solid #a78bfa;
+}
+
+.hero-primary-btn:hover {
+  background-color: #8b5cf6;
+}
+
+.hero-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid #777;
+}
+
+.hero-secondary-btn:hover {
+  border-color: #a78bfa;
+  color: #a78bfa;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* RESPONSIVE HERO */
+
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+    gap: 35px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    max-width: 400px;
+  }
+}
